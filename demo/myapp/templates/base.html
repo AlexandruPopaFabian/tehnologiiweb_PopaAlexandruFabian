@@ -1,0 +1,45 @@
+<!-- templates/base.html -->
+{% load static %}
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'CSS/style.css' %}">
+    <title>{% block title %}Site-ul Meu{% endblock %}</title>
+    {% block extra_css %}{% endblock %}
+</head>
+<body>
+
+    <!-- HEADER COMUN -->
+    <header>
+        <div class="container">
+            <h1>Comunitatea de Tehnologii Web 2026</h1>
+            <nav>
+                <a href="{% url 'home' %}">Acasă</a>
+                <a href="{% url 'chatbot' %}"> Chatbot</a>
+                <a href="{% url 'universities' %}"> Facultati</a>
+                <a href="{% url 'galerie' %}"> Galerie</a>
+                <a href="{% url 'pokemon' %}"> Pokemon API</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        {% block content %}
+        {% endblock %}
+    </main>
+
+    <!-- FOOTER COMUN -->
+     <footer>
+            <div class="container">
+            <p>&copy; 2026 Comunitatea de Tehnologii Web</p>
+            <p>
+                <a href="#">Universitatea de Vest din Timișoara</a> |
+                <a href="#">Facultatea de Informatică</a>
+            </p>
+            </div>
+    </footer>
+
+</body>
+</html>

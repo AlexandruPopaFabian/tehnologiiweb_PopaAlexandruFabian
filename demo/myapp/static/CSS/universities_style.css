@@ -1,54 +1,67 @@
-body {
-  margin: 0;
-  padding: 16px;
+.universities-wrapper {
+  flex: 1;
+  width: 100%;
+  padding: 24px 16px;
   background: #0f172a;
   color: #e5e7eb;
   font-family: Arial, sans-serif;
 }
 
-.status {
-  opacity: .8;
+.universities-wrapper h1 {
+  margin-bottom: 16px;
+}
+
+.universities-wrapper .controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.universities-wrapper .status {
+  opacity: 0.8;
   margin: 12px 0;
 }
 
-input, button {
-  padding: .5rem;
-  border-radius: .5rem;
+.universities-wrapper input,
+.universities-wrapper button {
+  padding: 0.5rem;
+  border-radius: 0.5rem;
   border: 1px solid #334155;
   background: #0b1220;
   color: #e5e7eb;
 }
 
-button {
+.universities-wrapper button {
   cursor: pointer;
-  margin-left: 8px;
 }
 
-button:hover {
+.universities-wrapper button:hover {
   background: #1e293b;
 }
 
-table {
+.universities-wrapper table {
   width: 100%;
   border-collapse: collapse;
   margin-top: 8px;
   background: #1e293b;
-  border-radius: .5rem;
+  border-radius: 0.5rem;
   overflow: hidden;
 }
 
-th, td {
-  padding: .55rem;
+.universities-wrapper th,
+.universities-wrapper td {
+  padding: 0.55rem;
   border-bottom: 1px solid #334155;
   text-align: left;
   vertical-align: top;
 }
 
-td a {
+.universities-wrapper td a {
   color: #a7f3d0;
   text-decoration: none;
 }
 
-td a:hover {
+.universities-wrapper td a:hover {
   text-decoration: underline;
 }
