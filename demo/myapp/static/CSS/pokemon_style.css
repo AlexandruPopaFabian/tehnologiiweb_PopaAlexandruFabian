@@ -1,11 +1,17 @@
-
-
-body {
-    font-family: sans-serif;
+.pokemon-wrapper {
+    flex: 1;
     width: 100%;
-    flex-direction: column;
-    min-height: 100vh;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 30px 20px;
+    font-family: sans-serif;
     display: flex;
+    flex-direction: column;
+}
+
+.pokemon-wrapper h1 {
+    margin-bottom: 10px;
+    color: #1e293b;
 }
 
 #searchForm {
@@ -15,19 +21,26 @@ body {
 }
 
 #queryInput {
-    padding: 0.5rem;
+    padding: 0.6rem 0.8rem;
     border-radius: 0.4rem;
     border: 1px solid #ccc;
+    font-size: 15px;
     flex: 1;
 }
 
 #searchBtn {
-    padding: 0.5rem 1rem;
+    padding: 0.6rem 1.2rem;
     border-radius: 0.4rem;
     border: none;
     background-color: #ef5350;
     color: white;
+    font-weight: bold;
     cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+#searchBtn:hover:not(:disabled) {
+    background-color: #d32f2f;
 }
 
 #searchBtn:disabled {
@@ -49,63 +62,16 @@ body {
 }
 
 .card {
+    background-color: #ffffff;
     padding: 1rem;
     border: 1px solid #ddd;
     border-radius: 0.6rem;
     text-align: center;
-    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
 }
 
 .card img {
     width: 120px;
     height: 120px;
     object-fit: contain;
-}
-
-header {
-    background-color: #1e293b;
-    padding: 20px 0;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
-}
-
-header h1{
-    color: white;
-}
-
-header nav {
-    display: flex;
-    justify-content: center;
-    gap: 20px;
-}
-
-header nav a {
-    color: #e2e8f0;
-    text-decoration: none;
-    font-weight: bold;
-    font-size: 16px;
-    transition: color 0.3s ease;
-}
-
-header nav a:hover { 
-    color: #38bdf8;
-}
-
-footer {
-    background-color: #0f172a;
-    color: #94a3b8;
-    text-align: center;
-    padding: 20px 0;
-    margin-top: auto;
-    font-size: 14px;
-}
-
-footer a {
-    color: #38bdf8;
-    text-decoration: none;
-    transition: color 0.3s ease;
-}
-
-footer a:hover {
-    color: #7dd3fc;
-    text-decoration: underline;
 }
