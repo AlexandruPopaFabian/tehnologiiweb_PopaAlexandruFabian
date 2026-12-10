@@ -10,4 +10,7 @@ urlpatterns = [
     path('register/', views.register, name='register'),
     path('universities/', views.universities, name='universities'),
     path('pokemon/', views.pokemon_page, name='pokemon'),
+    path('submit-review/', views.submit_review, name='submit_review'),
+    path('update-review/<int:review_id>/', views.update_review, name='update_review'),
+    path('delete-review/<int:review_id>/', views.delete_review, name='delete_review'),
 ]

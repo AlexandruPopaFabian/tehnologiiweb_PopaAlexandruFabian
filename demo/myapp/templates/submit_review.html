@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Submit a Review{% endblock %}
+
+{% block extra_css %}
+    <link rel="stylesheet" href="{% static 'CSS/reviews_style.css' %}">
+{% endblock %}
+
+{% block content %}
+    <div class="review-form-wrapper">
+        <h1>Submit a Review</h1>
+        <form method="post">
+            {% csrf_token %}
+            {{ form.as_p }}
+            <button type="submit">Submit Review</button>
+        </form>
+        <a href="{% url 'home' %}" class="back_to_home">Back to Home</a>
+    </div>
+{% endblock %}

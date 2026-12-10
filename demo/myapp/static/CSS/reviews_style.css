@@ -1,0 +1,116 @@
+.review-form-wrapper {
+    flex: 1;
+    width: 100%;
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 25px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.review-form-wrapper h1 {
+    margin-bottom: 16px;
+    color: #1e293b;
+}
+
+.review-form-wrapper form p {
+    margin-bottom: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.review-form-wrapper input,
+.review-form-wrapper select,
+.review-form-wrapper textarea {
+    padding: 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.review-form-wrapper button {
+    background-color: #1e293b;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-bottom: 12px;
+}
+
+.review-form-wrapper button:hover {
+    background-color: #334155;
+}
+
+.review-form-wrapper .btn-danger {
+    background-color: #dc2626;
+}
+
+.review-form-wrapper .btn-danger:hover {
+    background-color: #b91c1c;
+}
+
+.back_to_home {
+  display: inline-block;
+  margin-top: 12px;
+  color: #1e293b;
+  text-decoration: none;
+  font-weight: bold;
+  appearance: none;
+  background-color: #FAFBFC;
+  border: 1px solid rgba(27, 31, 35, 0.15);
+  border-radius: 6px;
+  box-shadow: rgba(27, 31, 35, 0.04) 0 1px 0, rgba(255, 255, 255, 0.25) 0 1px 0 inset;
+  box-sizing: border-box;
+  color: #24292E;
+  cursor: pointer;
+  display: inline-block;
+  font-family: -apple-system, system-ui, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  list-style: none;
+  padding: 6px 16px;
+  position: relative;
+  transition: background-color 0.2s cubic-bezier(0.3, 0, 0.5, 1);
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  vertical-align: middle;
+  white-space: nowrap;
+  word-wrap: break-word;
+}
+
+.back_to_home:hover {
+  background-color: #F3F4F6;
+  text-decoration: none;
+  transition-duration: 0.1s;
+}
+
+.back_to_home:disabled {
+  background-color: #FAFBFC;
+  border-color: rgba(27, 31, 35, 0.15);
+  color: #959DA5;
+  cursor: default;
+}
+
+.back_to_home:active {
+  background-color: #EDEFF2;
+  box-shadow: rgba(225, 228, 232, 0.2) 0 1px 0 inset;
+  transition: none 0s;
+}
+
+.back_to_home:focus {
+  outline: 1px transparent;
+}
+
+.back_to_home:before {
+  display: none;
+}
+
+.back_to_home:-webkit-details-marker {
+  display: none;
+}
